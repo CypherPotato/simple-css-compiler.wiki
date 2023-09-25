@@ -1,3 +1,4 @@
+# The nesting syntax
 
 The syntax is very similar to what other CSS preprocessors already deliver, the difference is that in the concatenation operator of the "&" selector, the space between the operator and the selector is ignored, and is immediately included next to the parent selector, example:
 
